@@ -1,0 +1,109 @@
+{
+  "title": "Tamil Nadu - The Land of Timeless Culture",
+  "task": "Generate an image",
+  "description": "Create a visually stunning image representing the rich cultural heritage, traditions and natural beauty of Tamil Nadu, India.",
+  "image_elements": {
+    "architecture": [
+      "Madurai Meenakshi Amman Temple",
+      "Thanjavur Brihadeeswarar Temple",
+      "Mahabalipuram Shore Temple"
+    ],
+    "traditional_culture": [
+      "Bharatanatyam dancer in traditional costume",
+      "Women wearing Kanchipuram silk sarees",
+      "Men wearing traditional white veshti",
+      "Traditional colorful Kolam",
+      "Thanjavur paintings"
+    ],
+    "festivals": [
+      "Pongal celebration",
+      "Decorated Pongal clay pot",
+      "Sugarcane",
+      "Traditional Jallikattu bull",
+      "Karthigai Deepam oil lamps"
+    ],
+    "traditional_food": [
+      "South Indian meals served on banana leaf",
+      "Idli and dosa",
+      "Sambar and chutney",
+      "Sweet Pongal",
+      "Filter coffee"
+    ],
+    "music_and_arts": [
+      "Nadaswaram",
+      "Thavil",
+      "Veena",
+      "Carnatic music",
+      "Karagattam",
+      "Silambam"
+    ],
+    "literature_and_language": [
+      "Tamil language",
+      "Thiruvalluvar statue",
+      "Ancient Tamil palm leaf manuscripts",
+      "Thirukkural"
+    ],
+    "natural_landscape": [
+      "Green paddy fields",
+      "Coconut trees",
+      "Ooty hills and tea plantations",
+      "Kanyakumari sunrise",
+      "Marina Beach"
+    ],
+    "state_identity": {
+      "state": "Tamil Nadu",
+      "capital": "Chennai",
+      "state_animal": "Nilgiri Tahr",
+      "state_bird": "Emerald Dove",
+      "state_flower": "Gloriosa Lily",
+      "state_tree": "Palmyra Palm"
+    }
+  },
+  "composition": {
+    "foreground": "Bharatanatyam dancer, colorful Kolam, Pongal pot and traditional food",
+    "middle_ground": "Traditional Tamil village, musicians, farmers and cultural celebrations",
+    "background": "Majestic temple towers, green mountains, coastline and golden sunrise",
+    "layout": "A harmonious cultural landscape with balanced placement of all major elements"
+  },
+  "visual_style": {
+    "art_style": "Cinematic photorealistic digital art",
+    "theme": "Traditional, majestic and culturally authentic",
+    "color_palette": [
+      "Royal gold",
+      "Deep maroon",
+      "Emerald green",
+      "Saffron",
+      "Turquoise blue"
+    ],
+    "lighting": "Warm golden-hour sunlight",
+    "mood": "Pride, prosperity, heritage and celebration",
+    "detail_level": "Ultra detailed",
+    "texture": "Rich and realistic"
+  },
+  "text_overlay": {
+    "main_title": "தமிழ்நாடு",
+    "subtitle": "Tamil Nadu - The Land of Timeless Culture",
+    "tagline": "யாதும் ஊரே யாவரும் கேளிர்",
+    "font_style": "Elegant traditional Tamil typography",
+    "font_color": "Royal gold",
+    "placement": "Top center"
+  },
+  "output_settings": {
+    "aspect_ratio": "16:9",
+    "target_resolution": "3840x2160",
+    "quality": "Ultra HD 4K",
+    "format": "PNG",
+    "orientation": "Landscape"
+  },
+  "negative_prompt": [
+    "Blurry image",
+    "Distorted faces",
+    "Incorrect Tamil spelling",
+    "Culturally inaccurate costumes",
+    "Incorrect temple architecture",
+    "Overcrowded composition",
+    "Unnatural colors",
+    "Watermarks",
+    "Low resolution"
+  ]
+}
